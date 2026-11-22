@@ -147,7 +147,7 @@ Seal Eggs is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.m
 - **Forks are welcome** on the same noncommercial terms. Keep the `Required Notice:` line, include or link the licence, and credit Bribery's Seal Eggs.
 - **Make and sell music with it**, including paid gigs, sessions and releases.
 - **Don't sell it.** No selling the firmware, patch data, changed versions, pre-flashed modules or paid packs that include it without written permission.
-- **Intellijel** may use Seal Eggs commercially, for example in official Sealegs firmware.
+- **Intellijel** may use Seal Eggs commercially for free with visible credit to Bribery, for example in official Sealegs firmware. Anything beyond that needs a written agreement with Bribery.
 
 The licence covers Bribery's own work only. Intellijel's firmware stays Intellijel's, and the Beads and stmlib code stays under the MIT licence ([LICENSE-beads.txt](LICENSE-beads.txt)). For any other commercial use, contact Bribery through [thisisbribery.com](https://thisisbribery.com).
 
